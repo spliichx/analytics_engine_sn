@@ -1,4 +1,20 @@
-.env
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
 .venv
-uv.lock
-uv.toml
+.env
+logs/
+target/
+dbt_packages/
+
+
+# Folders and profiles
+aws_dbt_snowflake_project/profiles.yml
+aws_dbt_snowflake_project/models/demo
+checks/
